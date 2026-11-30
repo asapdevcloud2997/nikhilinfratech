@@ -251,6 +251,10 @@ usePageHead({
               <span><a v-for="p in base.phones" :key="p" :href="`tel:${p.replace(/\s/g, '')}`">{{ p }}</a></span>
             </li>
             <li>
+              <span class="label">{{ t.contact.whatsapp }}</span>
+              <span><a class="wa-link" :href="base.whatsappChatUrl" rel="noopener noreferrer" target="_blank">{{ t.contact.whatsappCta }}</a></span>
+            </li>
+            <li>
               <span class="label">{{ t.contact.address }}</span>
               <span>{{ t.contact.addressText }}</span>
             </li>

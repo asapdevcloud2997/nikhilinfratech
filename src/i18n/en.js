@@ -141,7 +141,7 @@ export default {
   contact: {
     eyebrow: 'Contact', title: 'Let’s build the future together',
     text: 'Tell us about your project and we’ll get back to you. For inquiries and collaborations, reach us directly:',
-    phone: 'Phone', address: 'Address', website: 'Website',
+    phone: 'Phone', address: 'Address', website: 'Website', whatsapp: 'WhatsApp', whatsappCta: 'Chat with us on WhatsApp',
     addressText: '#168, Survey No. 7/2B, Royal Enclave Front Residency Phase 1 & 2, 1st Cross, 8th Phase, JP Nagar, Bangalore – 560092',
   },
   form: {

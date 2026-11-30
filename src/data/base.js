@@ -10,7 +10,9 @@ export const KANNADA_ENABLED = false
 export const base = {
   founded: 2012,
   phones: ['+91 90088 21155', '+91 93419 85014'],
-  whatsappNumber: '919008821155',
+  // WhatsApp number in international format (91 = India), used by the contact form and the chat link
+  whatsappNumber: '919880129358',
+  whatsappChatUrl: 'https://wa.me/919880129358?text=Welcome',
   website: 'https://www.nikhilinfratech.in',
   clients: ['NHAI', 'BBMP', 'BWSSB', 'KIADB'],
   // Chronological, oldest first (used by the timeline)
