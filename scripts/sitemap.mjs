@@ -1,5 +1,5 @@
 // Writes sitemap.xml and robots.txt into dist/ after the build.
-import { writeFileSync } from 'node:fs'
+import { writeFileSync, copyFileSync } from 'node:fs'
 import { SITE_URL, serviceSlugs, KANNADA_ENABLED } from '../src/data/base.js'
 
 const en = ['/', ...serviceSlugs.map((s) => `/services/${s}`)]
@@ -17,4 +17,6 @@ ${[...en, ...(KANNADA_ENABLED ? en.map(kn) : [])].map(entry).join('\n')}
 `
 writeFileSync('dist/sitemap.xml', xml)
 writeFileSync('dist/robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${SITE_URL}/sitemap.xml\n`)
-console.log('sitemap.xml and robots.txt written')
+// Unknown addresses get the home page, which then routes the visitor back to a real page
+copyFileSync('dist/index.html', 'dist/404.html')
+console.log('sitemap.xml, robots.txt and 404.html written')
