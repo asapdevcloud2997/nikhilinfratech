@@ -1,0 +1,26 @@
+{
+  "name": "nikhil-infratech-website",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite-ssg build && node scripts/sitemap.mjs",
+    "preview": "vite preview",
+    "audit": "npm audit --omit=dev",
+    "build:single": "vite build --config vite.single.config.js && node scripts/hash-csp.mjs dist-single/index.html"
+  },
+  "dependencies": {
+    "@fontsource-variable/overpass": "^5.3.0",
+    "@fontsource/noto-sans-kannada": "^5.3.0",
+    "@unhead/vue": "^2.1.19",
+    "vite-ssg": "^28.3.0",
+    "vue": "^3.5.13",
+    "vue-router": "^4.6.5"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.1",
+    "vite": "^6.0.7",
+    "vite-plugin-singlefile": "^2.3.4"
+  }
+}
