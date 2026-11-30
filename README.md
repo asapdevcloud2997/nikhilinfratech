@@ -23,7 +23,7 @@ The site address used for canonical links and the sitemap is `SITE_URL` in `src/
 
 ## Hosting
 The site is published to GitHub Pages by `.github/workflows/deploy.yml` on every push to `main`.
-The domain `www.nikhilinfratech.com` (registered at GoDaddy) points to GitHub Pages through DNS:
+The domain `www.nikhilinfratech.in` (registered at GoDaddy) points to GitHub Pages through DNS:
 - four `A` records for `@`: 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153
 - one `CNAME` record for `www`: `asapdevcloud2997.github.io`
 

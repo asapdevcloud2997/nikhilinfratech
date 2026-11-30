@@ -256,7 +256,7 @@ usePageHead({
             </li>
             <li>
               <span class="label">{{ t.contact.website }}</span>
-              <a :href="base.website" rel="noopener noreferrer" target="_blank">www.nikhilinfratech.com</a>
+              <a :href="base.website" rel="noopener noreferrer" target="_blank">www.nikhilinfratech.in</a>
             </li>
           </ul>
         </div>

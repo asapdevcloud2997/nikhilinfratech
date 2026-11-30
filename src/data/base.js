@@ -1,7 +1,7 @@
 // Language-independent facts from the Nikhil Infratech Company Profile 2026.
 // All wording lives in src/i18n/en.js and src/i18n/kn.js.
 
-export const SITE_URL = 'https://www.nikhilinfratech.com'
+export const SITE_URL = 'https://www.nikhilinfratech.in'
 
 // Kannada version: the translation is kept in src/i18n/kn.js but switched off for now.
 // Set this to true to bring back the language switch and the /kn pages.
@@ -11,7 +11,7 @@ export const base = {
   founded: 2012,
   phones: ['+91 90088 21155', '+91 93419 85014'],
   whatsappNumber: '919008821155',
-  website: 'https://www.nikhilinfratech.com',
+  website: 'https://www.nikhilinfratech.in',
   clients: ['NHAI', 'BBMP', 'BWSSB', 'KIADB'],
   // Chronological, oldest first (used by the timeline)
   projects: [
